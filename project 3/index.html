@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="An interactive webpage demonstrating JavaScript features and user experience.">
+    <title>Interactive Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Hedayat<span> Web Experience</span></h2>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeToggle" class="theme-btn">
+                🌙 Dark Mode
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <h1>Welcome to Hedayat Web Experience</h1>
+                <p>
+                    Explore a modern webpage powered by HTML,
+                    CSS and JavaScript.
+                </p>
+                <button id="welcomeBtn" class="primary-btn">
+                    Get Started
+                </button>
+                <p id="welcomeMessage" class="message" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <h2>Our Features</h2>
+
+            <div class="feature-container">
+                <article class="feature-card">
+                    <h3>Interactive Buttons</h3>
+                    <p>Buttons respond to user actions using JavaScript.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3>Form Validation</h3>
+                    <p>Forms check user input before submission.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3>Dynamic Content</h3>
+                    <p>Webpage content updates without reloading.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2>Contact Us</h2>
+            <p>Fill out the form below to send a message.</p>
+
+            <form id="contactForm">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" placeholder="Write your message" required></textarea>
+
+                <button type="submit" class="primary-btn">
+                    Submit Message
+                </button>
+
+                <p id="formMessage" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>@ Hedayat Web Experience.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
